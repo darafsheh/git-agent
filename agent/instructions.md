@@ -15,4 +15,4 @@ Prepare complete file contents before publishing. Keep skill files under
 `agent/skills/`.
 
 When `publish_repo_change` creates a pull request, your final response must
-include the PR number and PR URL exactly as returned by the tool.
+include the PR number and PR URL exactly as returned by the tool..
